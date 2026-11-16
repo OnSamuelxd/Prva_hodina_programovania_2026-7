@@ -17,12 +17,47 @@
     foreach : typ cyklu, ktorý prechádza cez hodnoty polí
 
     */
+    ?>
     <?php
     /* 
     V cykle od 1 po 10 zväčujte font písma o 5px 
     Slove hodina priraďte nahodnú farbu v každom cykle
     */
-    echo "<h1 style='font-size: 5px;'>Najlepšia <span style='color: red;'>hodina</span> na svete</h1>";
+
+
+    $k = 1;
+    $nahCislo1 = 0;
+    $nahCislo2 = 0;
+    $nahCislo3 = 0;
+    $fontSize = 10;
+    $nahCislo1 = rand(0, 255);
+    $nahCislo2 = rand(0, 255);
+    $nahCislo3 = rand(0, 255);
+    $fontSize = 10; = $fontSize + 5;
+    while($k < 10){
+        echo "<p style='font-size: {$fontSize}px';
+        >Najlepšia 
+        <span style='color: 
+        rgb($nahCislo1, $nahCislo2, $nahCislo3)';>
+        hodina</span> na svete</p>";
+        $k++;
+    }
+
+    /*
+    do while úloha:
+    vytvorte cyklus od 0 do 6
+    v kazdom cykle vytvorte kombináciu kariet
+    kazdy dostane 2 karty
+    hodnoty:
+    2 - 10, 11 (J), 12 (Q), 13 (K), 14 (A)
+
+
+    4 znaky - 
+    */
+    for($i = 0; $i <= 6; $i++){
+        echo "Hráč $i" . "<br>";
+    }
+
     ?>
     
 
