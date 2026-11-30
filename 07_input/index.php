@@ -8,6 +8,10 @@
 <body>
     <?php
         include "pomocny.php";
+
+        <br>
+
+        echo $premenna;
     ?>
 </body>
 </html>
