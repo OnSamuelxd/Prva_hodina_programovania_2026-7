@@ -7,11 +7,19 @@
 </head>
 <body>
     <?php
+        include "header.php";
+    ?>
+
+    <?php
         include "pomocny.php";
+    ?>
 
-        <br>
-
+    <?php
         echo $premenna;
+    ?>
+
+    <?php
+        include "body.php";
     ?>
 </body>
 </html>
